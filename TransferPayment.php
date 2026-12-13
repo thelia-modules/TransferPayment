@@ -110,7 +110,7 @@ class TransferPayment extends AbstractPaymentModule implements BalanceChargingPa
         }
     }
 
-    public function postActivation(ConnectionInterface $con = null): void
+    public function postActivation(?ConnectionInterface $con = null): void
     {
         $module = $this->getModuleModel();
 
